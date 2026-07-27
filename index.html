@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campo e Cidade</title>
+
+  <style>
+    /* Configuração geral da página */
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+
+    /* Container principal com borda espessa */
+    .card {
+      background-color: #ffffff;
+      border: 4px solid #2e7d32; /* Borda inicial verde */
+      border-radius: 12px;
+      padding: 25px;
+      max-width: 500px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      transition: all 0.3s ease;
+    }
+
+    /* Título principal */
+    h1 {
+      color: #2e7d32;
+      margin-bottom: 15px;
+    }
+
+    /* Estilização da Imagem */
+    .imagem-destaque {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      border: 2px solid #2e7d32;
+    }
+
+    /* Caixa interna onde o texto muda */
+    .caixa-texto {
+      border: 2px dashed #a5d6a7;
+      background-color: #e8f5e9;
+      padding: 15px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      font-size: 1.1rem;
+      min-height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Estilo dos botões */
+    .botoes button {
+      padding: 10px 20px;
+      font-size: 1rem;
+      font-weight: bold;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      margin: 0 5px;
+      transition: transform 0.2s;
+    }
+
+    .botoes button:hover {
+      transform: scale(1.05);
+    }
+
+    /* Cores dos botões */
+    .btn-campo { background-color: #4caf50; }  /* Verde */
+    .btn-cidade { background-color: #2196f3; } /* Azul */
+  </style>
+</head>
+<body>
+
+  <div class="card" id="cardContainer">
+    <h1 id="titulo">Campo e Cidade</h1>
+
+    <img id="imagemExibida" class="imagem-destaque" src="campo.jpeg" alt="Imagem do Campo">
+
+    <div class="caixa-texto" id="mensagem">
+      Clique nos botões abaixo para ver as informações do Campo ou da Cidade!
+    </div>
+
+    <div class="botoes">
+      <button class="btn-campo" onclick="mostrarCampo()">Campo</button>
+      <button class="btn-cidade" onclick="mostrarCidade()">Cidade</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
